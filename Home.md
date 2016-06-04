@@ -12,6 +12,6 @@ Also, solution should be free of charge (or low cost). The main architectural fa
 * Simple and scalable with clustering; easy to maintain and monitor
 * Open source and reliable search engine with reach API
 
-In general, solution contains 2 parts:
+In general, solution contains of 2 parts:
 * Back end. Elastic Search v5 was chosen as search engine for the solution. PowerShell scripts and ElasticSearch configurations were set up as examples for integration, automation and monitoring.
 * Front end. ASP.Net Core was chosen as best fitted for that kind of tasks. It covers all typical front end requirements
