@@ -4,10 +4,9 @@ This abstract describes some goals of the project.
 First of all, it is example of end to end solution for specific problem in specific scope. 
 The problem is how to find valuable info in the heap of (un)structured in fast, secure and reliable manner with minimum resources and efforts.
 
-The scope is typical corporate windows environment with common resources: shared files with predefined extension (pdf, msg, MS Office, images, etc.), Active Directory domain security, SQL Server databases. 
+The scope is typical corporate windows environment with common resources: shared files with predefined extension (pdf, MS Office documents and emails, images, etc.), Active Directory domain security, SQL Server databases, etc. 
 
-Also, solution should be free of charge (or low cost). 
-The main architectural factors are: 
+Also, solution should be free of charge (or low cost). The main architectural factors are: 
 * Containerisation. All modules are isolated and independent with
 * Customizable API and powerful front ends 
 * Simple and scalable with clustering; easy to maintain and monitor
