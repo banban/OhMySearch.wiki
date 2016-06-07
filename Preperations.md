@@ -1,5 +1,4 @@
-To be able index files you need set up environment variables and executables.
-Preparation check list:
+To be able index files you need set up environment variables and executables. Here is preparation check list:
 
 1. Run PowerShell command Add-WindowsFeature Desktop-Experience
 2. Install ImageMagick-6.9.3-Q16 or higher version
@@ -28,4 +27,5 @@ Elastic Search stack of products can be configured using [setup.ps1](https://git
 1. Download current version of binaries
 2. Setup environment variables
 3. Configure some key settings and plugins
-It is provided as a example and should be customized based on your vision
+
+The script is provided as a example and should be customized based on your vision
