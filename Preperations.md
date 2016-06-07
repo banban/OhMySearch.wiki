@@ -9,7 +9,7 @@ To be able index files you need set up environment variables and executables. He
  - LogDestinationPath= <$env:LOG_DIR>
  - fldr=C:\Search\Temp\OfficeFileConverter\Input
  - SourcePathTemplate=*\*\*\*\*\
-            DestinationPathTemplate=C:\Search\Temp\OfficeFileConverter\Output
+ - DestinationPathTemplate=C:\Search\Temp\OfficeFileConverter\Output
 1. Configure Azure (optional):
         Entity Recognition web services and keys
         Search Services and keys
