@@ -4,10 +4,11 @@ To be able index files you need set up environment variables and executables. He
 1. Install ImageMagick-6.9.3-Q16 or higher version
 1. Install Tesseract-OCR-3.02, GHostScript gs9.18 or latest versions
 1. Install DocumentFormat.OpenXml, OfficeFileConverter, b2xtranslator, itextsharp
-1. Configure temp folders and check references in config files. For example, C:\Search\Tools\Binn\OfficeFileConverter\Tools\ofc.ini
-            LogDestinationPath= <$env:LOG_DIR>
-            fldr=C:\Search\Temp\OfficeFileConverter\Input
-            SourcePathTemplate=*\*\*\*\*\
+1. Configure temp folders and check references in config files. For example,  
+ - C:\Search\Tools\Binn\OfficeFileConverter\Tools\ofc.ini
+ - LogDestinationPath= <$env:LOG_DIR>
+ - fldr=C:\Search\Temp\OfficeFileConverter\Input
+ - SourcePathTemplate=*\*\*\*\*\
             DestinationPathTemplate=C:\Search\Temp\OfficeFileConverter\Output
 1. Configure Azure (optional):
         Entity Recognition web services and keys
