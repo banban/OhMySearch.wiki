@@ -1,6 +1,6 @@
 To be able index files you need set up environment variables and executables. Here is preparation check list:
 
-1. Install [latest version](http://imagemagick.org/script/binary-releases.php) of ImageMagick-X.X.X-XX-Q16-x64-dll.exe and  [GHostScript](https://code.google.com/p/ghostscript)
+1. Install latest version of [ImageMagick](http://imagemagick.org/script/binary-releases.php) (for Windows version use file suffixed as -Q16-x64-dll.exe) and [GHostScript](https://code.google.com/p/ghostscript)
 1. Install [Tesseract-OCR-3.02](https://github.com/tesseract-ocr) and latest versions of [Leptonica](http://www.leptonica.com)
 1. Install latest version of [[Office compatibility pack]](http://www.microsoft.com/en-au/download/details.aspx?id=27836) [Office compatibility pack formatters](http://www.microsoft.com/en-us/download/details.aspx?id=3), [DocumentFormat.OpenXml](http://www.microsoft.com/en-au/download/details.aspx?id=30425), [OfficeFileConverter](https://technet.microsoft.com/en-us/library/cc179019(v=office.14).aspx), [b2xtranslator](https://sourceforge.net/projects/b2xtranslator), [itextsharp](https://sourceforge.net/projects/itextsharp)
 1. For SQL Server FTS install [Filter pack](http://www.microsoft.com/en-AU/download/details.aspx?id=17062) to support more file types for search
