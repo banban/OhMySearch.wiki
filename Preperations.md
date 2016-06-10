@@ -1,10 +1,10 @@
 To be able index files you need set up environment variables and executables. Here is preparation check list:
 
-1. Run PowerShell command Add-WindowsFeature Desktop-Experience
-1. Install ImageMagick-6.9.3-Q16 or higher version
-1. Install Tesseract-OCR-3.02, GHostScript gs9.18 or latest versions
-1. Install DocumentFormat.OpenXml, OfficeFileConverter, b2xtranslator, itextsharp
-1. Configure OfficeFileConverter here C:\Search\Tools\Binn\OfficeFileConverter\Tools\ofc.ini 
+1. Install [latest version](http://imagemagick.org/script/binary-releases.php) of ImageMagick-X.X.X-XX-Q16-x64-dll.exe and  [GHostScript](https://code.google.com/p/ghostscript)
+1. Install [Tesseract-OCR-3.02](https://github.com/tesseract-ocr) and latest versions of [Leptonica](http://www.leptonica.com)
+1. Install latest version of [[Office compatibility pack]](http://www.microsoft.com/en-au/download/details.aspx?id=27836) [Office compatibility pack formatters](http://www.microsoft.com/en-us/download/details.aspx?id=3), [DocumentFormat.OpenXml](http://www.microsoft.com/en-au/download/details.aspx?id=30425), [OfficeFileConverter](https://technet.microsoft.com/en-us/library/cc179019(v=office.14).aspx), [b2xtranslator](https://sourceforge.net/projects/b2xtranslator), [itextsharp](https://sourceforge.net/projects/itextsharp)
+1. For SQL Server FTS install [Filter pack](http://www.microsoft.com/en-AU/download/details.aspx?id=17062) to support more file types for search
+1. Configure OfficeFileConverter some parameters in ofc.ini file:
  - LogDestinationPath= <$env:LOG_DIR>
  - fldr=C:\Search\Temp\OfficeFileConverter\Input
  - SourcePathTemplate=\*\\\*\\\*\\\*\\\*\\
@@ -12,6 +12,7 @@ To be able index files you need set up environment variables and executables. He
 1. Configure Azure (optional):
         Entity Recognition web services and keys
         Search Services and keys
+1. Run PowerShell command Add-WindowsFeature Desktop-Experience
 1. To avoid 3rd party tools popup error dialogue, disable [Problem Reporting Setting](http://smallbusiness.chron.com/stop-werfaultexe-56154.html):
  - Click the "Action Center" icon, which looks like a flag, in the Windows 7 system tray on the taskbar.
  - Click "Open Action Center."
@@ -21,11 +22,8 @@ To be able index files you need set up environment variables and executables. He
  - Click the "OK" button.
  - Restart your computer to enable the new settings.! ![](https://github.com/banban/OhMySearch/blob/master/BackEnd/ConfigureActionCenter.png)
 1. Install PowerShell Image module from [here](https://gallery.technet.microsoft.com/scriptcenter/PowerShell-Image-module-caa4405a) to here: $env:PSModulePath -> C:\Program Files\WindowsPowerShell\Modules\Image
+1. Elastic Search stack of products can be configured using [setup.ps1](https://github.com/banban/OhMySearch/blob/master/BackEnd/Setup.ps1). The script is provided as an example and could be customized based on your requirements. It allows to:
 
-Elastic Search stack of products can be configured using [setup.ps1](https://github.com/banban/OhMySearch/blob/master/BackEnd/Setup.ps1). That file allows to:
- 
-1. Download current version of binaries
-1. Setup environment variables
-1. Configure some key settings and plugins
-
-The script is provided as a example and should be customized based on your vision
+* Download current version of binaries
+* Setup environment variables
+* Configure some key settings and plugins
