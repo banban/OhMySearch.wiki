@@ -12,14 +12,14 @@ To be able index files you need set up environment variables and executables. He
 1. Configure Azure (optional):
         Entity Recognition web services and keys
         Search Services and keys
-1. To avoid 3rd party tools error dialog, disable [Problem Reporting Setting](http://smallbusiness.chron.com/stop-werfaultexe-56154.html):
+1. To avoid 3rd party tools popup error dialogue, disable [Problem Reporting Setting](http://smallbusiness.chron.com/stop-werfaultexe-56154.html):
  - Click the "Action Center" icon, which looks like a flag, in the Windows 7 system tray on the taskbar.
  - Click "Open Action Center."
  - Click "Change Action Center Settings."
  - Click "Problem Reporting Settings."
  - Select the "Never Check for Solutions" option. This will disable Windows Error Reporting.
  - Click the "OK" button.
- - Restart your computer to enable the new settings.
+ - Restart your computer to enable the new settings.! ![](https://github.com/banban/OhMySearch/blob/master/BackEnd/ConfigureActionCenter.png)
 1. Install PowerShell Image module from [here](https://gallery.technet.microsoft.com/scriptcenter/PowerShell-Image-module-caa4405a) to here: $env:PSModulePath -> C:\Program Files\WindowsPowerShell\Modules\Image
 
 Elastic Search stack of products can be configured using [setup.ps1](https://github.com/banban/OhMySearch/blob/master/BackEnd/Setup.ps1). That file allows to:
