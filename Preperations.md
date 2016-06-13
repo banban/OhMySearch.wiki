@@ -6,13 +6,12 @@ Here is main preparation check list:
  - Inject environment variables into configuration files
  - Configure key settings and plugins
 
-The additional check list is required only if you need to convert different files into Json format using [this script](https://github.com/banban/OhMySearch/blob/master/BackEnd/Search.Index.Files.ps1):
+Next check list is required only if you need to convert different files into Json format using [this script](https://github.com/banban/OhMySearch/blob/master/BackEnd/Search.Index.Files.ps1):
 
 1. Install PowerShell Image module from [here](https://gallery.technet.microsoft.com/scriptcenter/PowerShell-Image-module-caa4405a) to here: $env:PSModulePath -> C:\Program Files\WindowsPowerShell\Modules\Image
 1. Install latest version of [ImageMagick](http://imagemagick.org/script/binary-releases.php) (for Windows version use file suffixed as -Q16-x64-dll.exe) and [GHostScript](https://code.google.com/p/ghostscript)
 1. Install [Tesseract-OCR-3.02](https://github.com/tesseract-ocr) and latest versions of [Leptonica](http://www.leptonica.com)
 1. Install latest version of [Office compatibility pack](http://www.microsoft.com/en-au/download/details.aspx?id=27836) [Office compatibility pack formatters](http://www.microsoft.com/en-us/download/details.aspx?id=3), [DocumentFormat.OpenXml](http://www.microsoft.com/en-au/download/details.aspx?id=30425), [OfficeFileConverter](https://technet.microsoft.com/en-us/library/cc179019(v=office.14).aspx), [b2xtranslator](https://sourceforge.net/projects/b2xtranslator), [itextsharp](https://sourceforge.net/projects/itextsharp)
-1. For SQL Server FTS install [Filter pack](http://www.microsoft.com/en-AU/download/details.aspx?id=17062) to support more file types for search
 1. Configure OfficeFileConverter some parameters in ofc.ini file:
  - LogDestinationPath= <$env:LOG_DIR>
  - fldr=C:\Search\Temp\OfficeFileConverter\Input
@@ -28,3 +27,7 @@ The additional check list is required only if you need to convert different file
  - Click the "OK" button.
  - Restart your computer to enable the new settings.! ![](https://github.com/banban/OhMySearch/blob/master/BackEnd/ConfigureActionCenter.png)
 
+If you plan to use SQL full text seach please check the following list:
+
+1. Install [Filter pack](http://www.microsoft.com/en-AU/download/details.aspx?id=17062) to support more file types for search
+1. Activate Semantic similarity database (available since 2012 in all editions including Express)
