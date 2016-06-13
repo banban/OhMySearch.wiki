@@ -12,8 +12,10 @@ Also, solution should be free of charge (or low cost). The main architectural fa
 * Simple and scalable with clustering; easy to maintain and monitor
 * Open source and reliable search engine with reach API
 
-In general, solution contains of 2 parts:
+In general, solution contains 2 parts:
 * Back end. Elastic Search v5 was chosen as search engine for the solution. PowerShell scripts and ElasticSearch configurations were set up as examples for integration, automation and monitoring.
 * Front end. ASP.Net Core was chosen as best fitted for that kind of tasks. It covers all typical front end requirements
 
 The key concept of isolation is environment. It allows to run dev, test and prod separately without crossing boundaries and changing code. Front/Back end executables and scripts read variables from environment. In current context **Environment - is Windows user profile**. Which means you can have only 1 environment per user profile.
+
+Please follow [Preperations](/banban/OhMySearch/wiki/Preperations) instructions.
