@@ -30,4 +30,4 @@ Next check list is required only if you need to convert different files into Jso
 If you plan to use SQL full text seach please check the following list:
 
 1. Install [Filter pack](http://www.microsoft.com/en-AU/download/details.aspx?id=17062) to support more file types for search
-1. Activate Semantic similarity database (available since 2012 in all editions including Express)
+1. Activate [semantic search](https://msdn.microsoft.com/en-us/library/gg492075.aspx) feature (available since 2012 in all editions including Express)
