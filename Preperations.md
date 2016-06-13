@@ -1,4 +1,4 @@
-The key concept of isolation is environment. It allows to run dev, test and prod separately without crossing boundaries and changing code. Front/Back end executables and scripts read variables from environment. In current context **Environment - is Windows user profile**. Which means you can have only 1 environment per user profile. Here is preparation check list:
+Here is preparation check list:
 
 1. Install latest version of [ImageMagick](http://imagemagick.org/script/binary-releases.php) (for Windows version use file suffixed as -Q16-x64-dll.exe) and [GHostScript](https://code.google.com/p/ghostscript)
 1. Install [Tesseract-OCR-3.02](https://github.com/tesseract-ocr) and latest versions of [Leptonica](http://www.leptonica.com)
