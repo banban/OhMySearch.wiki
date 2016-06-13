@@ -1,4 +1,4 @@
-The key concept of isolation is environment. It allows to run dev, test and prod separately without crossing boundaries and changing code. Fron/Back end executables and scripts read variables from environment. In current context **Environment - is Windows user profile**. Here is preparation check list:
+The key concept of isolation is environment. It allows to run dev, test and prod separately without crossing boundaries and changing code. Front/Back end executables and scripts read variables from environment. In current context **Environment - is Windows user profile**. Which means you can have only 1 environment per user profile. Here is preparation check list:
 
 1. Install latest version of [ImageMagick](http://imagemagick.org/script/binary-releases.php) (for Windows version use file suffixed as -Q16-x64-dll.exe) and [GHostScript](https://code.google.com/p/ghostscript)
 1. Install [Tesseract-OCR-3.02](https://github.com/tesseract-ocr) and latest versions of [Leptonica](http://www.leptonica.com)
@@ -22,7 +22,7 @@ The key concept of isolation is environment. It allows to run dev, test and prod
  - Click the "OK" button.
  - Restart your computer to enable the new settings.! ![](https://github.com/banban/OhMySearch/blob/master/BackEnd/ConfigureActionCenter.png)
 1. Install PowerShell Image module from [here](https://gallery.technet.microsoft.com/scriptcenter/PowerShell-Image-module-caa4405a) to here: $env:PSModulePath -> C:\Program Files\WindowsPowerShell\Modules\Image
-1. Configure environment using script[environment script] (https://github.com/banban/OhMySearch/blob/master/BackEnd/Search.Environment.ps1). It has to be done in admin mode!
+1. Configure environment using [environment script] (https://github.com/banban/OhMySearch/blob/master/BackEnd/Search.Environment.ps1). Please run it in admin mode! After that reopen other scripts and programs to reload environment variables.
 1. Elastic Search stack of products can be configured using [setup script](https://github.com/banban/OhMySearch/blob/master/BackEnd/Setup.ps1). The script is provided as an example and could be customized based on your requirements. It allows to:
 
 * Download current version of binaries
