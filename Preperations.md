@@ -1,7 +1,7 @@
 Here is main preparation check list:
 
 1. Configure environment using [environment script] (https://github.com/banban/OhMySearch/blob/master/BackEnd/Search.Environment.ps1). Please **run it in admin mode**. After that close and reopen PowerShell ISE to reload environment variables. Some provided settings depend on items below.
-1. Configure Elastic Search components using [setup script](https://github.com/banban/OhMySearch/blob/master/BackEnd/Setup.ps1). The script allows to:
+1. Configure Elastic Search components using [setup script](https://github.com/banban/OhMySearch/blob/master/BackEnd/Search.Setup.ps1). The script allows to:
  - check, download and unlock current version of binaries
  - Inject environment variables into configuration files
  - Configure key settings and plugins
