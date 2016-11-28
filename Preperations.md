@@ -10,7 +10,7 @@ Next check list is required only if you need to convert different files into Jso
 
 1. Install PowerShell Image module from [here](https://gallery.technet.microsoft.com/scriptcenter/PowerShell-Image-module-caa4405a) to here: $env:PSModulePath -> C:\Program Files\WindowsPowerShell\Modules\Image
 1. Install latest version of [ImageMagick](http://imagemagick.org/script/binary-releases.php) (for Windows version use file suffixed as -Q16-x64-dll.exe) and [GHostScript](https://code.google.com/p/ghostscript)
-1. Install [Tesseract-OCR-3.02](https://github.com/tesseract-ocr) and latest versions of [Leptonica](http://www.leptonica.com). Apply [hot fix](http://stackoverflow.com/questions/35270473/how-to-install-leptonicatesseract-on-windows-without-visual-studio-to-use-in-an).
+1. Install [Tesseract-OCR](https://github.com/tesseract-ocr) and add [tessdata](https://github.com/tesseract-ocr/tessdata).
 1. Install latest version of [Office compatibility pack](http://www.microsoft.com/en-au/download/details.aspx?id=27836) [Office compatibility pack formatters](http://www.microsoft.com/en-us/download/details.aspx?id=3), [DocumentFormat.OpenXml](http://www.microsoft.com/en-au/download/details.aspx?id=30425), [OfficeFileConverter](https://technet.microsoft.com/en-us/library/cc179019(v=office.14).aspx), [b2xtranslator](https://sourceforge.net/projects/b2xtranslator), [itextsharp](https://sourceforge.net/projects/itextsharp)
 1. Configure OfficeFileConverter some parameters in ofc.ini file:
  - LogDestinationPath= <$env:LOG_DIR>
